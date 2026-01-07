@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="NONE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="8b2b7258-02b3-4666-81fc-3ae81cbdf2bc" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/java/com/example/tp2_ralphzeidanralphtouma/ClothingActivity.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/java/com/example/tp2_ralphzeidanralphtouma/DashboardActivity.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/java/com/example/tp2_ralphzeidanralphtouma/RankingActivity.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/java/com/example/tp2_ralphzeidanralphtouma/RankingAdapter.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/java/com/example/tp2_ralphzeidanralphtouma/RecommendationsActivity.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/java/com/example/tp2_ralphzeidanralphtouma/data/AppDatabase.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/java/com/example/tp2_ralphzeidanralphtouma/data/CityUsage.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/java/com/example/tp2_ralphzeidanralphtouma/data/CityUsageDao.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/java/com/example/tp2_ralphzeidanralphtouma/data/CityUsageRepository.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/java/com/example/tp2_ralphzeidanralphtouma/data/LatestWeather.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/java/com/example/tp2_ralphzeidanralphtouma/data/LatestWeatherDao.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/java/com/example/tp2_ralphzeidanralphtouma/data/model/ForecastResponse.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/java/com/example/tp2_ralphzeidanralphtouma/data/model/GeoCity.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/java/com/example/tp2_ralphzeidanralphtouma/data/model/WeatherResponse.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/java/com/example/tp2_ralphzeidanralphtouma/data/remote/RetrofitClient.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/java/com/example/tp2_ralphzeidanralphtouma/data/remote/WeatherApi.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/java/com/example/tp2_ralphzeidanralphtouma/data/repository/WeatherRepository.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/java/com/example/tp2_ralphzeidanralphtouma/smart/SmartRules.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/java/com/example/tp2_ralphzeidanralphtouma/smart/WeatherSnapshot.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/java/com/example/tp2_ralphzeidanralphtouma/ui/HourlyForecastAdapter.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/java/com/example/tp2_ralphzeidanralphtouma/ui/SmartViewModel.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/java/com/example/tp2_ralphzeidanralphtouma/ui/main/WeatherViewModel.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/java/com/example/tp2_ralphzeidanralphtouma/ui/main/WeatherViewModelFactory.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/res/drawable/bg_clear_day.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/res/drawable/bg_clear_night.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/res/drawable/bg_clouds_day.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/res/drawable/bg_clouds_night.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/res/drawable/bg_glass_card.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/res/drawable/bg_rain_day.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/res/drawable/bg_rain_night.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/res/drawable/bg_weather_cloudy.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/res/drawable/bg_weather_gradient.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/res/drawable/bg_weather_rain.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/res/drawable/bg_weather_sunny.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/res/layout/activity_clothing.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/res/layout/activity_dashboard.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/res/layout/activity_ranking.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/res/layout/activity_recommendations.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/res/layout/item_forecast_day.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/res/layout/item_hourly.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/res/layout/item_ranking.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/res/xml/network_security_config.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/.idea/gradle.xml" beforeDir="false" afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/.idea/gradle.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/build.gradle.kts" beforeDir="false" afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/build.gradle.kts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/AndroidManifest.xml" beforeDir="false" afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/AndroidManifest.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/java/com/example/tp2_ralphzeidanralphtouma/MainActivity.kt" beforeDir="false" afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/java/com/example/tp2_ralphzeidanralphtouma/MainActivity.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/java/com/example/tp2_ralphzeidanralphtouma/ui/theme/Color.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/java/com/example/tp2_ralphzeidanralphtouma/ui/theme/Theme.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/java/com/example/tp2_ralphzeidanralphtouma/ui/theme/Type.kt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/res/layout/activity_main.xml" beforeDir="false" afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/res/layout/activity_main.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/res/values/themes.xml" beforeDir="false" afterPath="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma/app/src/main/res/values/themes.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/TP2_RalphZeidanRalphTouma" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="35ntevkEsGtBTJlOgZ1tYJXun2I" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/USER/Desktop/AndroidWeatherProject&quot;
+  }
+}</component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="8b2b7258-02b3-4666-81fc-3ae81cbdf2bc" name="Changes" comment="" />
+      <created>1763757763480</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1763757763480</updated>
+    </task>
+    <servers />
+  </component>
+</project>
